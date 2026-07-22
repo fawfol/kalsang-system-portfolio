@@ -1,0 +1,13 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Bare-Metal Dark Background -->
+  <rect width="512" height="512" rx="112" fill="#0B0B0B"/>
+  
+  <!-- Subtle Cyan Hardware Trace Border -->
+  <rect x="32" y="32" width="448" height="448" rx="80" stroke="#22D3EE" stroke-width="16" stroke-opacity="0.3"/>
+  
+  <!-- The 'K' - Slate Vertical Core -->
+  <path d="M192 144V368" stroke="#E2E8F0" stroke-width="64" stroke-linecap="round"/>
+  
+  <!-- The 'K' - Cyan Intersecting Branches -->
+  <path d="M352 144L192 256L352 368" stroke="#22D3EE" stroke-width="64" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
